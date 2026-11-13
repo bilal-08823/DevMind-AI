@@ -7,7 +7,7 @@ export const AppLayout = () => {
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-[#0B1020] text-[#F8FAFC]">
+    <div className="min-h-screen bg-[#070A14] text-[#F8FAFC]">
       {/* Mobile backdrop */}
       {sidebarOpen && (
         <div
