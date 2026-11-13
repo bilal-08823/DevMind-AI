@@ -1,0 +1,34 @@
+{
+  "name": "devmind-ai",
+  "version": "1.0.0",
+  "description": "DevMind AI - AI-powered GitHub repository intelligence platform",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
+    "dev:server": "npm run dev --workspace=server",
+    "dev:client": "npm run dev --workspace=client",
+    "build": "npm run build --workspace=client",
+    "test": "npm run test --workspace=server",
+    "lint": "echo \"No linter configured yet\"",
+    "postinstall": "node scripts/patch-rollup.js"
+  },
+  "devDependencies": {
+    "@rollup/wasm-node": "^4.68.3",
+    "concurrently": "^9.1.2"
+  },
+  "keywords": [
+    "ai",
+    "github",
+    "code-intelligence",
+    "rag",
+    "gemini",
+    "mongodb",
+    "mern"
+  ],
+  "author": "DevMind Team",
+  "license": "MIT"
+}
