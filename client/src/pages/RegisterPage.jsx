@@ -4,6 +4,7 @@ import { Sparkles, User, Mail, Lock, CheckCircle2, XCircle, AlertCircle } from '
 import { useAuthStore } from '../store/authStore';
 import { Button } from '../components/ui/Button';
 import { Input } from '../components/ui/Input';
+import { BrandLogo } from '../components/ui/BrandLogo';
 
 export const RegisterPage = () => {
   const [name, setName] = useState('');
@@ -54,12 +55,7 @@ export const RegisterPage = () => {
         {/* Logo Header */}
         <div className="text-center mb-8">
           <Link to="/" className="inline-flex items-center gap-2.5 mb-3">
-            <div className="h-9 w-9 rounded-xl bg-gradient-to-tr from-indigo-600 to-indigo-400 flex items-center justify-center text-white shadow-lg shadow-indigo-500/30">
-              <Sparkles className="h-5 w-5" />
-            </div>
-            <span className="font-extrabold text-2xl tracking-tight text-[#F8FAFC]">
-              DevMind<span className="text-[#6366F1]">.AI</span>
-            </span>
+            <BrandLogo className="h-10 w-10" showText textClassName="font-extrabold text-2xl tracking-tight text-[#F8FAFC]" />
           </Link>
           <h2 className="text-xl font-bold text-[#F8FAFC]">Create developer account</h2>
           <p className="text-xs text-[#94A3B8] mt-1">Start analyzing and querying code with RAG</p>

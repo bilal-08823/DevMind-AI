@@ -22,6 +22,7 @@ import {
 import { Button } from '../components/ui/Button';
 import { Badge } from '../components/ui/Badge';
 import { Skeleton } from '../components/ui/Skeleton';
+import { BrandLogo } from '../components/ui/BrandLogo';
 import { repositoryApi } from '../api/repositories';
 import { chatApi } from '../api/chat';
 import { useAuthStore } from '../store/authStore';
@@ -345,8 +346,8 @@ export const ChatPage = () => {
             {messages.length === 0 ? (
               /* Empty state / Welcome prompt */
               <div className="h-full flex flex-col items-center justify-center text-center max-w-lg mx-auto py-8">
-                <div className="h-12 w-12 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center mb-4">
-                  <BotMessageSquare className="h-6 w-6" />
+                <div className="mb-4">
+                  <BrandLogo className="h-14 w-14" />
                 </div>
                 <h3 className="text-base font-bold text-[#F8FAFC]">
                   Ask Anything About Your Codebase
@@ -381,9 +382,7 @@ export const ChatPage = () => {
                   }`}
                 >
                   {msg.role === 'assistant' && (
-                    <div className="h-8 w-8 rounded-lg bg-gradient-to-tr from-indigo-600 to-indigo-400 flex items-center justify-center text-white flex-shrink-0 shadow-md">
-                      <Sparkles className="h-4 w-4" />
-                    </div>
+                    <BrandLogo className="h-8 w-8" />
                   )}
 
                   <div
@@ -440,9 +439,7 @@ export const ChatPage = () => {
             {/* In-flight loading animation */}
             {isSending && (
               <div className="flex gap-3.5 justify-start">
-                <div className="h-8 w-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white flex-shrink-0 animate-pulse">
-                  <Sparkles className="h-4 w-4" />
-                </div>
+                <BrandLogo className="h-8 w-8 animate-pulse" />
                 <div className="bg-[#0E1422] border border-[#1E293B] rounded-2xl rounded-bl-sm p-4 text-xs text-[#94A3B8] space-y-2">
                   <div className="flex items-center gap-2 text-indigo-400 font-medium">
                     <RefreshCw className="h-3.5 w-3.5 animate-spin" />

@@ -2,6 +2,7 @@ import React from 'react';
 import { Menu, Github, Bell, ExternalLink } from 'lucide-react';
 import { useAuthStore } from '../../store/authStore';
 import { Badge } from '../ui/Badge';
+import { BrandLogo } from '../ui/BrandLogo';
 
 export const Navbar = ({ onMenuClick }) => {
   const { user, isGitHubConnected } = useAuthStore();
@@ -17,6 +18,7 @@ export const Navbar = ({ onMenuClick }) => {
           <Menu className="h-5 w-5" />
         </button>
         <div className="hidden sm:flex items-center gap-2 text-xs text-[#94A3B8]">
+          <BrandLogo className="h-5 w-5 rounded-md shadow-none border-cyan-500/20" />
           <span className="font-medium text-[#F8FAFC]">DevMind AI</span>
           <span>/</span>
           <span>Code Intelligence Console</span>

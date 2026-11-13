@@ -1,13 +1,14 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Sparkles, Home, ArrowLeft } from 'lucide-react';
+import { Home, ArrowLeft } from 'lucide-react';
 import { Button } from '../components/ui/Button';
+import { BrandLogo } from '../components/ui/BrandLogo';
 
 export const NotFoundPage = () => {
   return (
     <div className="min-h-screen bg-[#0B1020] flex flex-col items-center justify-center px-4 text-center">
-      <div className="h-16 w-16 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 mb-6">
-        <Sparkles className="h-8 w-8" />
+      <div className="mb-6">
+        <BrandLogo className="h-16 w-16" />
       </div>
       <h1 className="text-5xl font-extrabold text-[#F8FAFC] tracking-tight">404</h1>
       <h2 className="text-lg font-semibold text-slate-300 mt-2">Page Not Found</h2>

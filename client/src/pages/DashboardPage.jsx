@@ -17,6 +17,7 @@ import { Button } from '../components/ui/Button';
 import { Card, CardHeader, CardTitle, CardContent } from '../components/ui/Card';
 import { Badge } from '../components/ui/Badge';
 import { Skeleton } from '../components/ui/Skeleton';
+import { BrandLogo } from '../components/ui/BrandLogo';
 import apiClient from '../api/client';
 import { ImportRepositoryModal } from '../components/repositories/ImportRepositoryModal';
 
@@ -63,8 +64,8 @@ export const DashboardPage = () => {
       {/* Welcome Banner */}
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 p-6 rounded-2xl bg-gradient-to-r from-[#151E30] via-[#172238] to-[#121B2C] border border-[#1E293B] shadow-lg">
         <div className="space-y-1">
-          <div className="inline-flex items-center gap-1.5 text-xs text-indigo-400 font-medium">
-            <Sparkles className="h-3.5 w-3.5" />
+          <div className="inline-flex items-center gap-1.5 text-xs text-cyan-400 font-medium">
+            <BrandLogo className="h-4 w-4 rounded-sm" />
             <span>Developer Intelligence Hub</span>
           </div>
           <h1 className="text-2xl font-bold text-[#F8FAFC]">

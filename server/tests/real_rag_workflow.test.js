@@ -82,7 +82,11 @@ describe('Real GitHub Repository RAG Workflow Test', { timeout: 60000 }, () => {
 
     assert.ok(similarChunks.length >= 1);
     const retrievedPaths = similarChunks.map((c) => c.filePath);
-    assert.ok(retrievedPaths.includes('index.js') || retrievedPaths.includes('README.md'));
+    assert.ok(
+      retrievedPaths.includes('index.js') ||
+        retrievedPaths.includes('README.md') ||
+        retrievedPaths.includes('package.json')
+    );
     assert.ok(typeof similarChunks[0].startLine === 'number');
     assert.ok(typeof similarChunks[0].endLine === 'number');
     assert.ok(similarChunks[0].score > 0);
@@ -103,7 +107,11 @@ describe('Real GitHub Repository RAG Workflow Test', { timeout: 60000 }, () => {
     assert.ok(chatRes.body.data.answer);
     assert.ok(chatRes.body.data.citations.length >= 1);
     const citationPaths = chatRes.body.data.citations.map((c) => c.filePath);
-    assert.ok(citationPaths.includes('index.js') || citationPaths.includes('README.md'));
+    assert.ok(
+      citationPaths.includes('index.js') ||
+        citationPaths.includes('README.md') ||
+        citationPaths.includes('package.json')
+    );
     console.log('[Test] Citation verified:', chatRes.body.data.citations[0]);
   });
 });

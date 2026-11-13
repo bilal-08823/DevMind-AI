@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { Button } from '../components/ui/Button';
 import { Badge } from '../components/ui/Badge';
+import { BrandLogo } from '../components/ui/BrandLogo';
 
 export const LandingPage = () => {
   return (
@@ -20,14 +21,9 @@ export const LandingPage = () => {
       {/* Top Navbar */}
       <nav className="border-b border-[#1E293B]/60 bg-[#0B1020]/80 backdrop-blur-md sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <div className="h-9 w-9 rounded-xl bg-gradient-to-tr from-indigo-600 to-indigo-400 flex items-center justify-center text-white shadow-lg shadow-indigo-500/30">
-              <Sparkles className="h-5 w-5" />
-            </div>
-            <span className="font-extrabold text-xl tracking-tight text-[#F8FAFC]">
-              DevMind<span className="text-[#6366F1]">.AI</span>
-            </span>
-          </div>
+          <Link to="/" className="flex items-center gap-3">
+            <BrandLogo className="h-9 w-9" showText textClassName="font-extrabold text-xl tracking-tight text-[#F8FAFC]" />
+          </Link>
 
           <div className="flex items-center gap-3">
             <Link to="/login">

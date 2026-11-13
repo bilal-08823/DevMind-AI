@@ -8,10 +8,10 @@ import {
   FileCode2,
   Settings,
   LogOut,
-  Sparkles,
   ChevronRight,
 } from 'lucide-react';
 import { useAuthStore } from '../../store/authStore';
+import { BrandLogo } from '../ui/BrandLogo';
 
 const navItems = [
   { name: 'Dashboard', path: '/dashboard', icon: LayoutDashboard },
@@ -40,12 +40,7 @@ export const Sidebar = ({ isOpen, setIsOpen }) => {
       {/* Brand Header */}
       <div className="h-16 flex items-center px-6 border-b border-[#1E293B] justify-between">
         <NavLink to="/dashboard" className="flex items-center gap-2.5">
-          <div className="h-8 w-8 rounded-lg bg-gradient-to-tr from-indigo-600 to-indigo-400 flex items-center justify-center text-white shadow-md shadow-indigo-500/30">
-            <Sparkles className="h-4 w-4" />
-          </div>
-          <span className="font-bold text-lg tracking-tight text-[#F8FAFC]">
-            DevMind<span className="text-[#6366F1]">.AI</span>
-          </span>
+          <BrandLogo className="h-8 w-8" showText textClassName="font-bold text-lg tracking-tight text-[#F8FAFC]" />
         </NavLink>
       </div>
 
