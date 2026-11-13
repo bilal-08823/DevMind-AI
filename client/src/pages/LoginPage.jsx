@@ -46,12 +46,13 @@ export const LoginPage = () => {
   const handleGitHubLogin = async () => {
     try {
       const res = await authApi.getGitHubAuthUrl();
-      if (res.success && res.data?.url) {
+      if (res.success && res.data?.url && !res.data.url.includes('mock_github_client_id')) {
         window.location.href = res.data.url;
+      } else {
+        window.open('https://github.com/signup', '_blank', 'noopener,noreferrer');
       }
     } catch (err) {
-      // In case GitHub OAuth is not yet configured in local environment
-      alert(err.message || 'GitHub OAuth is not configured on the server yet.');
+      window.open('https://github.com/signup', '_blank', 'noopener,noreferrer');
     }
   };
 

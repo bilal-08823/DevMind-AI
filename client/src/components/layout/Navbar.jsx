@@ -34,19 +34,26 @@ export const Navbar = ({ onMenuClick }) => {
             <span>@{user.githubUsername || 'connected'}</span>
           </Badge>
         ) : (
-          <Badge variant="warning" size="sm" className="hidden sm:inline-flex items-center gap-1.5 py-1">
-            <Github className="h-3 w-3" />
-            <span>GitHub Not Linked</span>
-          </Badge>
+          <a
+            href="https://github.com/signup"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Sign up for GitHub"
+          >
+            <Badge variant="warning" size="sm" className="hidden sm:inline-flex items-center gap-1.5 py-1 hover:border-yellow-500/50 cursor-pointer">
+              <Github className="h-3 w-3" />
+              <span>Sign up for GitHub</span>
+            </Badge>
+          </a>
         )}
 
-        {/* External Docs Link */}
+        {/* GitHub Sign Up Button */}
         <a
-          href="https://github.com"
+          href="https://github.com/signup"
           target="_blank"
           rel="noopener noreferrer"
           className="p-2 rounded-lg text-[#94A3B8] hover:text-[#F8FAFC] hover:bg-[#151E30] transition-colors"
-          title="GitHub Integration"
+          title="Sign up for GitHub"
         >
           <Github className="h-4 w-4" />
         </a>

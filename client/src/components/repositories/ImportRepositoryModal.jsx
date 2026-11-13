@@ -63,11 +63,13 @@ export const ImportRepositoryModal = ({ isOpen, onClose, onSuccess }) => {
   const handleConnectGitHub = async () => {
     try {
       const res = await authApi.getGitHubAuthUrl();
-      if (res.success && res.data?.url) {
+      if (res.success && res.data?.url && !res.data.url.includes('mock_github_client_id')) {
         window.location.href = res.data.url;
+      } else {
+        window.open('https://github.com/signup', '_blank', 'noopener,noreferrer');
       }
     } catch (err) {
-      setGhError(err.message || 'Failed to initiate GitHub OAuth');
+      window.open('https://github.com/signup', '_blank', 'noopener,noreferrer');
     }
   };
 

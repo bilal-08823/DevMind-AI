@@ -179,7 +179,7 @@ export const LandingPage = () => {
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p>© 2026 DevMind AI. Understand your codebase. Find answers. Build better software.</p>
           <div className="flex items-center gap-6">
-            <a href="https://github.com" target="_blank" rel="noreferrer" className="hover:text-[#F8FAFC]">GitHub</a>
+            <a href="https://github.com/signup" target="_blank" rel="noreferrer" className="hover:text-[#F8FAFC]">GitHub</a>
             <Link to="/login" className="hover:text-[#F8FAFC]">Sign In</Link>
             <Link to="/register" className="hover:text-[#F8FAFC]">Register</Link>
           </div>
