@@ -252,19 +252,24 @@ export const LandingPage = () => {
                     <Github className="h-8 w-8 text-white" />
                   </div>
 
-                  {/* Central glowing AI Brain icon */}
-                  <div className="relative h-44 w-44 mx-auto rounded-full bg-gradient-to-tr from-purple-900/40 via-blue-900/30 to-purple-800/40 border border-purple-400/40 flex items-center justify-center shadow-inner">
-                    {/* Concentric radiant circuit arcs */}
-                    <svg className="absolute inset-0 w-full h-full text-purple-400/30 animate-spin" style={{ animationDuration: '30s' }} viewBox="0 0 100 100">
-                      <circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" strokeWidth="1" strokeDasharray="6 6" />
-                      <circle cx="50" cy="50" r="32" fill="none" stroke="currentColor" strokeWidth="0.8" strokeDasharray="4 8" />
+                  {/* Central glowing AI Brain icon - FULL CIRCLE */}
+                  <div className="relative h-48 w-48 sm:h-52 sm:w-52 mx-auto rounded-full p-2 bg-gradient-to-tr from-purple-600/30 via-cyan-500/20 to-purple-500/40 border-2 border-purple-400/70 shadow-[0_0_50px_rgba(168,85,247,0.4)] flex items-center justify-center">
+                    {/* Concentric rotating neon circuit arcs */}
+                    <svg className="absolute -inset-3.5 w-[calc(100%+28px)] h-[calc(100%+28px)] text-purple-400/40 animate-spin pointer-events-none" style={{ animationDuration: '30s' }} viewBox="0 0 100 100">
+                      <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" strokeWidth="1" strokeDasharray="6 6" />
+                      <circle cx="50" cy="50" r="39" fill="none" stroke="currentColor" strokeWidth="0.8" strokeDasharray="4 8" />
                     </svg>
 
-                    <div className="h-28 w-28 rounded-full bg-[#070A14] border-2 border-purple-400 flex flex-col items-center justify-center shadow-lg shadow-purple-500/50">
-                      <BrandLogo className="h-14 w-14 border-none shadow-none" />
-                      <span className="text-[10px] font-extrabold tracking-wider text-purple-300 font-mono mt-0.5">
-                        AI CORE
-                      </span>
+                    {/* The Full Circle Cybernetic Artwork */}
+                    <div className="relative h-full w-full rounded-full overflow-hidden border-2 border-cyan-400/70 shadow-2xl group">
+                      <img
+                        src="/devmind-logo.webp"
+                        alt="DevMind AI Core"
+                        className="h-full w-full object-cover transform scale-110 group-hover:scale-115 transition-transform duration-500"
+                      />
+                      {/* Ethereal neon inner ring & subtle gradient vignette */}
+                      <div className="absolute inset-0 rounded-full ring-2 ring-inset ring-purple-400/40 pointer-events-none" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-purple-950/40 via-transparent to-cyan-400/10 pointer-events-none" />
                     </div>
                   </div>
 
