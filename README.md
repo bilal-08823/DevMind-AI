@@ -355,7 +355,6 @@ Contributions and improvement suggestions are welcome. For a change:
 
 DevMind AI is released under the **MIT License**. See the [`LICENSE`](LICENSE) file for the complete license text.
 
-Before publishing, replace the `[Your Name]` placeholder in `LICENSE` with the copyright holder’s legal name or organization.
 
 
 
